@@ -165,18 +165,19 @@ footer p{color:var(--muted);margin:0 0 1.25rem}
 
     <article class="project">
       <div>
-        <h3>Golf course resource optimization</h3>
-        <p class="meta">Operations Research course project<br>Scotsdale Golf Course, Bella Vista, AR</p>
-        <span class="status">In progress</span>
+        <h3><a href="cubs-pitching.html" style="color:inherit;text-decoration:none">Building an injury-proof Cubs pitching staff</a></h3>
+        <p class="meta">INEG 26103, Intro to Operations Research, Fall 2026<br>Team project with Brock [Last name]</p>
+        <span class="status">Complete</span>
       </div>
       <div>
-        <p>Golf courses use a lot of water and bunker sand, and both cost money. This project asks how a course can keep those resources as low as possible while still maximizing its potential profit. I narrowed the scope to a single course, Scotsdale in Bella Vista, so the model can use real conditions instead of generic numbers.</p>
+        <p>About 45% of MLB pitchers land on the injured list each year, yet roster decisions are usually made as if everyone stays healthy. We built a two-stage stochastic integer program that picks the Chicago Cubs' 2027 pitching staff from 53 real free agents and the current roster, then tests it against 200 simulated injury seasons.</p>
         <dl class="model">
-          <div><dt>Goal</dt><dd>Minimize water and sand use while maximizing potential profit</dd></div>
-          <div><dt>Data</dt><dd>Bunker sand quantities estimated from satellite images of the course</dd></div>
-          <div><dt>Assumptions</dt><dd>The course stays open year-round; a scheduling component is being explored</dd></div>
+          <div><dt>Model</dt><dd>Stage 1 signs pitchers under a $127M budget; stage 2 assigns innings to whoever is healthy in each scenario, with call-ups covering the rest.</dd></div>
+          <div><dt>Result</dt><dd>Planning for injuries is worth 0.92 WAR, about one win a season, by buying a sixth starter instead of extra relievers.</dd></div>
+          <div><dt>Data</dt><dd>FanGraphs projections, MLB Trade Rumors contract predictions, and 162 real injured-list stints from 2024–26.</dd></div>
         </dl>
-        <ul class="tags"><li>Python</li><li>Optimization modeling</li><li>Operations research</li></ul>
+        <ul class="tags"><li>AMPL</li><li>CPLEX</li><li>Python</li><li>Stochastic programming</li><li>Monte Carlo simulation</li></ul>
+        <p style="margin-top:1rem"><a href="cubs-pitching.html">Read the full project page →</a></p>
       </div>
     </article>
 
