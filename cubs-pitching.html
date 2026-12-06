@@ -134,6 +134,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);font-size:.82rem;line-height:1.35;padding:.4rem .6rem;border-radius:4px;white-space:nowrap;opacity:0;transition:opacity .1s;z-index:2}
 
 /* reflection */
+.reflection p{margin:0 0 1.1rem}
+.reflection p:last-child{margin-bottom:0}
 .todo{border:2px dashed var(--khaki);border-radius:4px;padding:1.5rem 1.75rem;background:var(--surface);max-width:44rem}
 .todo .tag{display:inline-block;font-size:.8rem;font-weight:600;color:var(--paper);background:var(--pine);padding:.15rem .55rem;border-radius:3px;margin-bottom:.75rem}
 .todo ul{margin:.5rem 0 0;padding-left:1.2rem;color:var(--muted)}
@@ -348,18 +350,12 @@ footer{padding:3rem 0 3.5rem}
   <div class="wrap">
     <h2>Reflection</h2>
     <p class="lede">What this project taught me, in my own words.</p>
-
-    
-    <div class="todo">
-      <span class="tag">Sam: write this section yourself</span>
-      <p style="margin:0">This part has to be personal, so it's left for you. Some questions to answer:</p>
-      <ul>
-        <li>What did you personally work on, and what did Brock take the lead on?</li>
-        <li>What was hardest for you, and how did you get past it?</li>
-        <li>What clicked about stochastic programming that a regular LP didn't teach you?</li>
-        <li>How did using AI change how you worked, and what did you have to check yourself?</li>
-        <li>What would you do differently, and where could you use this kind of model again (in IE or outside baseball)?</li>
-      </ul>
+    <div class="narrow reflection">
+      <p>During this project, I learned a lot about stochastic modeling. I also expanded how I use IntelliJ, using it to build a simulation in Python, and then connected that simulation to an optimization model in AMPL.</p>
+      <p>There were plenty of challenges along the way. Our first idea, a golf course optimization, would not have met many of the assignment's requirements, so we had to rethink the problem. We also ran into problems gathering data and learning how to connect our simulation to the model in AMPL and CPLEX. Working through those problems together and deciding on the best way to tackle them is what moved the project forward.</p>
+      <p>Apart from coming up with the original project idea, I'm most proud of our extension, where we translated our results into wins and compared our projected records with the Cubs' actual 2026 season.</p>
+      <p>The simulation side of operations research is where I grew the most. In class we formulate models, but we don't often see them in action. The simulation let us put our research into motion by actually testing our methods. Working with Brock helped too. It was my first time working on a project this size with a small group, and knowing each other's roles and what needed to get done was vital.</p>
+      <p>By the end, working in AMPL felt much easier. I understood what each line of code was doing in Colab, and it was rewarding to see our formulation pay off. I also feel more confident working as a team and collaborating on creative work, like building the presentation and the project documents.</p>
     </div>
   </div>
 </section>
